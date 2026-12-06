@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>STRATEGYM — Thinking is a trainable skill</title>
+  <meta name="description" content="10 хвилин на день, щоб тренувати стратегічне мислення на реалістичних бізнес-кейсах.">
+  <meta name="theme-color" content="#0A0A0A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230A0A0A'/%3E%3Crect x='5' y='5' width='6' height='6' fill='%23FF481F'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-scene="off">
+  <a class="skip" href="#main">Перейти до вмісту</a>
+
+  <!-- Поле: сітка, піксельний кінь, вогонь (canvas, лише графіка) -->
+  <canvas id="field" aria-hidden="true"></canvas>
+
+  <div id="app">
+    <noscript>
+      <p style="padding:24px;font-family:sans-serif">STRATEGYM працює в браузері й потребує JavaScript. Увімкни його, щоб почати тренування.</p>
+    </noscript>
+  </div>
+
+  <!-- Шари переходів: портал-квадрат і піксельне розчинення -->
+  <div class="portal" id="portal" aria-hidden="true" hidden></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scan" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="live" aria-live="assertive"></div>
+
+  <!-- Контент кейсів: редагуй лише цей файл -->
+  <script src="assets/js/data/cases.js"></script>
+  <!-- Графіки до кейсів: цифри беруться з тексту кейсів -->
+  <script src="assets/js/data/visuals.js"></script>
+  <!-- Логіка застосунку -->
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/motion.js"></script>
+  <script src="assets/js/hero.js"></script>
+  <script src="assets/js/viz.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
